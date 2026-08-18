@@ -28,355 +28,51 @@
     }
 
     body {
-      font-family: Georgia, "Times New Roman", serif;
-      color: #eab348;
+      display: flex;
+      justify-content: center;
       overflow-x: hidden;
     }
 
     .page {
+      position: relative;
       width: 100%;
       max-width: 710px;
       margin: 0 auto;
-      min-height: 100vh;
-      padding: 0 20px 38px;
-      background:
-        radial-gradient(
-          circle at 50% 12%,
-          #241602 0%,
-          #0b0702 36%,
-          #030201 67%,
-          #000 100%
-        );
+      background: #000;
     }
 
-    /* ===== KEYHOLE IMAGE ===== */
-
-    .hero {
-      width: 100%;
-      margin: 0 auto;
-      padding-top: 8px;
-      text-align: center;
-    }
-
-    .hero img {
+    .design {
       display: block;
       width: 100%;
       height: auto;
-      margin: 0 auto;
-
-      filter:
-        drop-shadow(0 0 8px rgba(255, 175, 30, 0.30))
-        drop-shadow(0 0 20px rgba(255, 145, 0, 0.14));
     }
 
-    /* ===== CHOOSE YOUR ROOM ===== */
-
-    .choose {
-      margin: 12px 0 7px;
-      text-align: center;
-
-      font-size: 16px;
-      letter-spacing: 7px;
-      font-weight: 400;
-
-      color: #e5b34e;
-
-      text-shadow:
-        0 0 8px rgba(255, 180, 35, 0.35);
-    }
-
-    .ornament {
-      position: relative;
-      width: 145px;
-      height: 1px;
-
-      margin: 0 auto 24px;
-
-      background:
-        linear-gradient(
-          90deg,
-          transparent,
-          #d89c28,
-          transparent
-        );
-    }
-
-    .ornament::after {
-      content: "◆";
-
+    .hotspot {
       position: absolute;
-      left: 50%;
-      top: 50%;
-
-      transform: translate(-50%, -50%);
-
-      padding: 0 8px;
-
-      background: #050301;
-
-      color: #d99c28;
-
-      font-size: 9px;
-    }
-
-    /* ===== CARDS ===== */
-
-    .links {
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-
-    .card {
-      position: relative;
-
-      display: grid;
-      grid-template-columns: 76px 1fr 58px;
-      align-items: center;
-      gap: 16px;
-
-      width: 100%;
-      min-height: 126px;
-
-      padding: 17px 18px;
-
-      color: #f2c45d;
+      left: 5.8%;
+      width: 88.4%;
+      z-index: 10;
       text-decoration: none;
-
-      border: 2px solid #d99a23;
-      border-radius: 17px;
-
-      background:
-        radial-gradient(
-          circle at 50% 50%,
-          rgba(77, 41, 4, 0.48),
-          rgba(12, 7, 2, 0.96) 66%
-        );
-
-      box-shadow:
-        inset 0 0 0 1px rgba(255, 210, 102, 0.14),
-        inset 0 0 24px rgba(255, 151, 0, 0.05),
-        0 0 7px rgba(255, 166, 16, 0.42),
-        0 0 17px rgba(255, 133, 0, 0.15);
-
-      cursor: pointer;
-
-      transition:
-        transform 0.12s ease,
-        box-shadow 0.12s ease;
+      border-radius: 18px;
     }
 
-    .card::before {
-      content: "";
-
-      position: absolute;
-      left: 11%;
-      right: 11%;
-      top: -2px;
-
-      height: 2px;
-
-      background:
-        linear-gradient(
-          90deg,
-          transparent,
-          #ffca55,
-          transparent
-        );
-
-      box-shadow:
-        0 0 10px rgba(255, 175, 24, 0.68);
+    .secret-room {
+      top: 57.3%;
+      height: 11.5%;
     }
 
-    .card:active {
-      transform: scale(0.975);
-
-      box-shadow:
-        inset 0 0 26px rgba(255, 170, 24, 0.10),
-        0 0 24px rgba(255, 169, 20, 0.60);
+    .togather {
+      top: 69.8%;
+      height: 11.4%;
     }
 
-    /* ===== LEFT LOGO ===== */
-
-    .logo {
-      width: 72px;
-      height: 72px;
-
-      display: grid;
-      place-items: center;
-
-      border: 1.7px solid #d99e2d;
-      border-radius: 50%;
-
-      color: #edbd50;
-
-      background:
-        radial-gradient(
-          circle,
-          #2a1805 0%,
-          #090502 74%
-        );
-
-      box-shadow:
-        0 0 12px rgba(255, 166, 20, 0.22);
-
-      font-size: 25px;
-      line-height: 1;
+    .zentea {
+      top: 82.0%;
+      height: 11.2%;
     }
 
-    .logo.tg {
-      font-size: 20px;
-    }
-
-    .logo.zt {
-      font-size: 21px;
-    }
-
-    /* ===== TEXT ===== */
-
-    .info {
-      min-width: 0;
-      text-align: left;
-    }
-
-    .name {
-      margin: 0;
-
-      color: #f0c25e;
-
-      font-size: 34px;
-      font-weight: 400;
-      line-height: 1.05;
-
-      white-space: nowrap;
-
-      text-shadow:
-        0 0 8px rgba(255, 183, 40, 0.18);
-    }
-
-    .type {
-      margin-top: 11px;
-
-      font-family:
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        Arial,
-        sans-serif;
-
-      color: #d6a13a;
-
-      font-size: 10px;
-      font-weight: 600;
-
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
-
-    /* ===== ARROW ===== */
-
-    .arrow {
-      width: 55px;
-      height: 55px;
-
-      display: grid;
-      place-items: center;
-
-      border: 2px solid #e0a52f;
-      border-radius: 50%;
-
-      background:
-        radial-gradient(
-          circle,
-          rgba(86, 48, 6, 0.70),
-          rgba(10, 6, 2, 0.97)
-        );
-
-      color: #ffd060;
-
-      font-family: Arial, sans-serif;
-      font-size: 31px;
-
-      box-shadow:
-        0 0 11px rgba(255, 165, 13, 0.65),
-        inset 0 0 10px rgba(255, 196, 67, 0.08);
-    }
-
-    /* ===== SMALL IPHONES ===== */
-
-    @media (max-width: 430px) {
-
-      .page {
-        padding-left: 14px;
-        padding-right: 14px;
-      }
-
-      .choose {
-        font-size: 13px;
-        letter-spacing: 5px;
-      }
-
-      .card {
-        grid-template-columns: 62px 1fr 46px;
-        gap: 12px;
-
-        min-height: 108px;
-
-        padding: 14px 13px;
-      }
-
-      .logo {
-        width: 60px;
-        height: 60px;
-
-        font-size: 21px;
-      }
-
-      .logo.tg,
-      .logo.zt {
-        font-size: 17px;
-      }
-
-      .name {
-        font-size: 27px;
-      }
-
-      .type {
-        margin-top: 8px;
-
-        font-size: 8px;
-        letter-spacing: 1.4px;
-      }
-
-      .arrow {
-        width: 44px;
-        height: 44px;
-
-        font-size: 25px;
-      }
-    }
-
-    @media (max-width: 360px) {
-
-      .card {
-        grid-template-columns: 52px 1fr 39px;
-        gap: 9px;
-      }
-
-      .logo {
-        width: 50px;
-        height: 50px;
-      }
-
-      .name {
-        font-size: 23px;
-      }
-
-      .arrow {
-        width: 38px;
-        height: 38px;
-        font-size: 22px;
-      }
+    .hotspot:active {
+      background: rgba(255, 190, 60, 0.08);
     }
   </style>
 </head>
@@ -385,126 +81,35 @@
 
   <main class="page">
 
-    <!-- GOLD KEYHOLE -->
+    <img
+      class="design"
+      src="./F61978BD-FD6C-4340-B54C-1F0443F76FB3.png"
+      alt="Choose Your Room"
+    >
 
-    <div class="hero">
-      <img
-        src="./F61978BD-FD6C-4340-B54C-1F0443F76FB3.png"
-        alt="Choose your room"
-      >
-    </div>
+    <a
+      class="hotspot secret-room"
+      href="https://www.instagram.com/secretroom.gdansk/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Secret Room Instagram"
+    ></a>
 
+    <a
+      class="hotspot togather"
+      href="https://www.instagram.com/to.gather.gdansk/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="to.gather Instagram"
+    ></a>
 
-    <div class="choose">
-      CHOOSE YOUR ROOM
-    </div>
-
-    <div class="ornament"></div>
-
-
-    <section class="links">
-
-
-      <!-- SECRET ROOM -->
-
-      <a
-        class="card"
-        href="https://www.instagram.com/secretroom.gdansk/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Open Secret Room Instagram"
-      >
-
-        <div class="logo">
-          SR
-        </div>
-
-        <div class="info">
-
-          <div class="name">
-            SECRET ROOM
-          </div>
-
-          <div class="type">
-            Lounge · Bar · Restaurant
-          </div>
-
-        </div>
-
-        <div class="arrow">
-          →
-        </div>
-
-      </a>
-
-
-      <!-- TO.GATHER -->
-
-      <a
-        class="card"
-        href="https://www.instagram.com/to.gather.gdansk/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Open to.gather Instagram"
-      >
-
-        <div class="logo tg">
-          TG
-        </div>
-
-        <div class="info">
-
-          <div class="name">
-            to.gather
-          </div>
-
-          <div class="type">
-            Japanese Restaurant
-          </div>
-
-        </div>
-
-        <div class="arrow">
-          →
-        </div>
-
-      </a>
-
-
-      <!-- ZENTEA -->
-
-      <a
-        class="card"
-        href="https://www.instagram.com/zentea.gdansk/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Open ZenTea Instagram"
-      >
-
-        <div class="logo zt">
-          ZT
-        </div>
-
-        <div class="info">
-
-          <div class="name">
-            ZenTea
-          </div>
-
-          <div class="type">
-            China Tea
-          </div>
-
-        </div>
-
-        <div class="arrow">
-          →
-        </div>
-
-      </a>
-
-
-    </section>
+    <a
+      class="hotspot zentea"
+      href="https://www.instagram.com/zentea.gdansk/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="ZenTea Instagram"
+    ></a>
 
   </main>
 
