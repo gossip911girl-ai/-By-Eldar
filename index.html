@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>By Eldar</title>
 
   <style>
@@ -16,7 +15,7 @@
       min-height: 100vh;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       background:
-        radial-gradient(circle at top, #30332d 0%, #121312 45%, #050505 100%);
+        radial-gradient(circle at top, #2b2b2b 0%, #111 45%, #000 100%);
       color: white;
       display: flex;
       justify-content: center;
@@ -63,51 +62,48 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-
       width: 100%;
       min-height: 92px;
-      padding: 20px 24px;
-
-      color: white;
-      text-decoration: none;
-
+      padding: 20px 22px;
       border: 1px solid rgba(255,255,255,.16);
       border-radius: 22px;
       background: rgba(255,255,255,.06);
+      text-decoration: none;
+      color: white;
+      text-align: left;
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
-
-      transition: .2s ease;
     }
 
     .card:active {
       transform: scale(.98);
-      background: rgba(255,255,255,.11);
+      background: rgba(255,255,255,.10);
+    }
+
+    .info {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
     }
 
     .name {
-      text-align: left;
+      font-family: Georgia, "Times New Roman", serif;
       font-size: 23px;
-      font-weight: 500;
     }
 
-    .type {
-      display: block;
-      margin-top: 5px;
-      font-size: 11px;
-      font-weight: 400;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      opacity: .45;
+    .instagram {
+      font-size: 12px;
+      opacity: .5;
+      letter-spacing: .5px;
     }
 
     .arrow {
       font-size: 25px;
-      opacity: .55;
+      opacity: .65;
     }
 
-    footer {
-      margin-top: 55px;
+    .footer {
+      margin-top: 48px;
       font-size: 10px;
       letter-spacing: 3px;
       text-transform: uppercase;
@@ -120,53 +116,62 @@
 
   <main class="page">
 
-    <div class="eyebrow">Gdańsk</div>
+    <div class="eyebrow">My Gdańsk</div>
 
     <h1>By Eldar</h1>
 
     <div class="subtitle">
-      Three places. Three stories.
+      Miejsca, które warto znać.
     </div>
 
     <div class="links">
 
       <a class="card"
-         href="https://www.instagram.com/secretroom.gdansk/"
-         target="_blank">
-        <div class="name">
-          Secret Room
-          <span class="type">Lounge · Bar · Restaurant</span>
+         href="https://www.instagram.com/secretroom.gdansk?igsh=bDk4bzVha2YxbTRh"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="info">
+          <div class="name">Secret Room</div>
+          <div class="instagram">@secretroom.gdansk</div>
         </div>
-        <div class="arrow">↗</div>
+
+        <div class="arrow">→</div>
       </a>
 
 
       <a class="card"
-         href="https://www.instagram.com/to.gather.gdansk/"
-         target="_blank">
-        <div class="name">
-          to.gather
-          <span class="type">Japanese Restaurant</span>
+         href="https://www.instagram.com/to.gather.gdansk?igsh=OGQ4eDNudmtwd2o="
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="info">
+          <div class="name">ToGather</div>
+          <div class="instagram">@to.gather.gdansk</div>
         </div>
-        <div class="arrow">↗</div>
+
+        <div class="arrow">→</div>
       </a>
 
 
       <a class="card"
-         href="https://www.instagram.com/zentea.gdansk/"
-         target="_blank">
-        <div class="name">
-          ZenTea
-          <span class="type">China Tea</span>
+         href="https://www.instagram.com/zentea.gdansk?igsh=MTdvZ2Jhb2Q1bTY1Zw=="
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="info">
+          <div class="name">Zen Tea</div>
+          <div class="instagram">@zentea.gdansk</div>
         </div>
-        <div class="arrow">↗</div>
+
+        <div class="arrow">→</div>
       </a>
 
     </div>
 
-    <footer>
-      Gdańsk · 2026
-    </footer>
+    <div class="footer">
+      Gdańsk • Selected by Eldar
+    </div>
 
   </main>
 
